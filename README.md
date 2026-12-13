@@ -33,6 +33,9 @@
 - Добавляйте собственные термины, фамилии и аббревиатуры в список исключений, которые никогда не будут переключаться автоматически.
 - Задавайте персональные правила автозамены (`исходное -> целевое`) с сохранением регистра первой буквы или CapsLock.
 
+- **Умный фильтр приложений (`ignored_apps`) и защита от Shift+Click:** автопереключение и Push-to-Talk автоматически отключаются в консолях, IDE и играх, а клик мышью отменяет случайное удержание Shift.
+- **Новый единый интерфейс:** современная светлая тема Precision Slate & Indigo, векторные иконки и редактор исключаемых программ прямо в настройках.
+
 ### 5. 🎙️ Сверхбыстрый ввод голосом через Groq Whisper AI (<300 мс) и AI-пунктуация
 - **Push-to-Talk (Удержание левого Shift)** или **одиночный тап по F8**: диктуйте текст в любом окне Windows.
 - Работает через ультраскоростные LPU-процессоры **Groq Cloud** с моделью `whisper-large-v3-turbo` или локальные модели (Sber GigaAM, Faster-Whisper).
@@ -64,11 +67,11 @@
 
 1. Скачайте официальный установщик:
    <p align="left">
-     <a href="https://github.com/prorokusa/RusEn-App/releases/latest/download/RusEn_Setup_v1.1.0.exe">
-       <img src="https://img.shields.io/badge/⬇️%20Скачать%20RusEn-v1.1.0%20(Setup.exe)-4F46E5?style=for-the-badge&logo=windows&logoColor=white" alt="Download">
+     <a href="https://github.com/prorokusa/RusEn-App/releases/latest/download/RusEn_Setup_v1.2.0.exe">
+       <img src="https://img.shields.io/badge/⬇️%20Скачать%20RusEn-v1.2.0%20(Setup.exe)-4F46E5?style=for-the-badge&logo=windows&logoColor=white" alt="Download">
      </a>
    </p>
-2. Запустите `RusEn_Setup_v1.1.0.exe` и следуйте шагам мастера установки.
+2. Запустите `RusEn_Setup_v1.2.0.exe` и следуйте шагам мастера установки.
 3. В системном трее Windows (рядом с часами) появится иконка **RusEn**.
 
 ---
